@@ -15,8 +15,8 @@ Use it for media monitoring, news aggregation, sentiment analysis, market intell
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Restaurant Dive Article API](#restaurant-dive-article-api) | `/v2/restaurantdive/article` | 1 | Read one Restaurant Dive story |
-| [Restaurant Dive Search API](#restaurant-dive-search-api) | `/v2/restaurantdive/search` | 1 | List Restaurant Dive stories from the front page or a keyword. |
+| [Restaurant Dive Article API](#restaurant-dive-article-api) | `/v2/restaurantdive/article` | 100 | Read one Restaurant Dive story |
+| [Restaurant Dive Search API](#restaurant-dive-search-api) | `/v2/restaurantdive/search` | 100 | List Restaurant Dive stories from the front page or a keyword. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one Restaurant Dive story: headline, byline, timestamps, and paragraphs.
 
-`GET | POST https://api.piloterr.com/v2/restaurantdive/article` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/restaurantdive/article` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -148,7 +148,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 List Restaurant Dive stories from the front page or a keyword.
 
-`GET | POST https://api.piloterr.com/v2/restaurantdive/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/restaurantdive/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -299,7 +299,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/restaurantdive/article` **1**, `/v2/restaurantdive/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/restaurantdive/article` **100**, `/v2/restaurantdive/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Restaurant Dive API return?
 
