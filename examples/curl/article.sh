@@ -5,4 +5,4 @@ set -euo pipefail
 
 curl -sS --fail-with-body -G "https://api.piloterr.com/v2/restaurantdive/article" \
   -H "x-api-key: ${PILOTERR_API_KEY}" \
-  --data-urlencode query=https://www.restaurantdive.com/news/value-wars-end-in-defeat-quality-competition/876304/
+  --data-urlencode query=https://www.restaurantdive.com/news/ruby-tuesday-closes-60-restaurants-2026/886601/

@@ -10,7 +10,7 @@ using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(120) };
 http.DefaultRequestHeaders.Add("x-api-key", apiKey);
 
 var query =
-    "query=" + Uri.EscapeDataString("https://www.restaurantdive.com/news/value-wars-end-in-defeat-quality-competition/876304/");
+    "query=" + Uri.EscapeDataString("https://www.restaurantdive.com/news/ruby-tuesday-closes-60-restaurants-2026/886601/");
 
 var response = await http.GetAsync("https://api.piloterr.com/v2/restaurantdive/article?" + query);
 var body = await response.Content.ReadAsStringAsync();

@@ -14,7 +14,7 @@ public class ArticleExample {
     }
 
     public static void main(String[] args) throws Exception {
-        String query = "query=" + enc("https://www.restaurantdive.com/news/value-wars-end-in-defeat-quality-competition/876304/");
+        String query = "query=" + enc("https://www.restaurantdive.com/news/ruby-tuesday-closes-60-restaurants-2026/886601/");
 
         HttpRequest request = HttpRequest.newBuilder()
             .uri(URI.create("https://api.piloterr.com/v2/restaurantdive/article?" + query))

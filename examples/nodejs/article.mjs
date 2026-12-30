@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node article.mjs
 
 const params = new URLSearchParams({
-  "query": "https://www.restaurantdive.com/news/value-wars-end-in-defeat-quality-competition/876304/",
+  "query": "https://www.restaurantdive.com/news/ruby-tuesday-closes-60-restaurants-2026/886601/",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/restaurantdive/article?${params}`, {

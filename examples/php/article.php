@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php article.php
 
 $params = http_build_query([
-    'query' => 'https://www.restaurantdive.com/news/value-wars-end-in-defeat-quality-competition/876304/',
+    'query' => 'https://www.restaurantdive.com/news/ruby-tuesday-closes-60-restaurants-2026/886601/',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/restaurantdive/article?' . $params);
